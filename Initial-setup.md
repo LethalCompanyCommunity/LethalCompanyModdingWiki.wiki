@@ -84,3 +84,7 @@ In short, Git(Hub) allows you to do the following things without hassle:
 Without going into too much detail, there is a difference between "Git", and "GitHub". Git is a program that anyone can run. GitHub is a website that makes this program available to others through the cloud - allowing for collaborating, and remote backups. You *can* just use Git locally, but you'll lose a lot of the benefits. An alternative to GitHub is [GitLab](https://about.gitlab.com/).
 
 To create an account, simply go to [GitHub's home page](https://github.com/) and follow the steps. GitHub also has a [guide](https://docs.github.com/en/get-started/onboarding/getting-started-with-your-github-account) on creating a new account (just ignore the step about checking pricing plans - you don't need a paid account, this is primarily for companies and professional users).
+
+# Next steps
+
+Now that you've set up everything, you'll want to proceed to the [starting a mod](https://github.com/LethalCompany/LethalCompanyModdingWiki/wiki/Starting-a-mod) article!
