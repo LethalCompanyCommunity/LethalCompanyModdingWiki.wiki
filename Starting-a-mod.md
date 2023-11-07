@@ -1,0 +1,36 @@
+# Setting up your project
+> This guide assumes you've completed all the required steps in [initial setup](https://github.com/LethalCompany/LethalCompanyModdingWiki/wiki/Initial-setup), or that you know what you're doing.
+
+This guide follows certain parts of the [official BepInEx guide](https://docs.bepinex.dev/articles/dev_guide/plugin_tutorial/2_plugin_start.html).
+
+## Creating your project
+
+First things first, you'll need to create your project. If you've not done so already, we recommend running the following command in a console to add some BepInEx templates for new projects:
+
+```cmd
+dotnet new -i BepInEx.Templates --nuget-source https://nuget.bepinex.dev/v3/index.json
+```
+
+Next, you'll want to create a new project (sometimes called "solution", in CSharp). There are two main ways to do this.
+
+### Using an IDE (more control)
+Depending on your IDE, this process will look slightly different. You'll want to give the solution the name of your soon-to-be mod. If given the option to use a template (you may want to google for *"how to use template in `insert your IDE name here, for example "Rider" or "Visual Studio"`"*), use the `BepInEx 5 Plugin Template`.
+
+### Using the console (simpler)
+Alternatively, you can open a console and run the following command, assuming you've set up the templates using the command above. Replace `MyFirstPlugin` with your mod's name:
+
+```cmd
+dotnet new bepinex5plugin -n MyFirstPlugin -T "netstandard2.1" -U "2022.3.9"
+```
+
+## Organising your modding projects
+
+We recommend creating a folder somewhere easily accessible that will store all of your future modding projects. Something like "LethalCompanyMods". Move the newly created folder for your mod into this folder, to keep things well-organised.
+
+## Making sure your mod is set up correctly
+
+Mods are developed for specific versions of Unity and .NET, which can be specified in a configuration file. This file is a `.csproj` file, and has as name the name of your mod (e.g. `MyFirstPlugin.csproj`). If you used the console command correctly, it should work out of the box. However, you'll want to double check this to prevent any easy-to-fix problems that can result from this.
+
+Our [template project](https://github.com/LethalCompany/LethalCompanyModdingWiki/tree/main/LethalCompanyPluginTemplate) has an example `.csproj` file that is properly configured, which can be found [here](https://github.com/LethalCompany/LethalCompanyModdingWiki/blob/main/LethalCompanyPluginTemplate/LethalCompanyPluginTemplate.csproj). Please check and compare your local mod's file with this file, and make sure the following segment is the same (except for the `AssemblyName`, `Description`, and `Version`).
+
+![image](https://github.com/LethalCompany/LethalCompanyModdingWiki/assets/89798523/e09a8ae7-3c13-42a0-88bb-cf017b59abbc)
