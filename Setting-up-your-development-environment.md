@@ -26,23 +26,6 @@ For IDE's, we recommend one of the following free options:
 If you have access to a Jetbrains License, we recommend the following paid option:
 - [Rider](https://www.jetbrains.com/rider/) -- **Recommended** (The author of this article uses it himself) -- An all-in-one package. Comparable to Visual Studio. Has a built-in decompiler, which can save some time.
 
-## Decompiler
-A decompiler allows you to decompile an existing program. This is technical terminology that can roughly be translated to "it allows you to peek behind the curtain and see what the code of a program looks like". Why is this important, you may ask? Well, if we're going to mod a game, we first need to know *what* to mod. Do we want to reduce the price of items? We'll need to know in what part of the code items are displayed and sold to the player. Do we want to add a weather condition? We'll need to know in what parts of the code the game handles and spawns weather.
-
-We recommend one (or both) of two free options:
-- [dnSpy](https://github.com/dnSpy/dnSpy)
-- [ILSpy](https://github.com/icsharpcode/ILSpy)
-
-If you have access to a Jetbrains License, we recommend the following paid option:
-- [Rider](https://www.jetbrains.com/rider/) -- As mentioned previously, this IDE has a built-in decompiler. This can save you some time. Note that the above two tools can apparently be integrated into Visual Studio, though the author has no experience with this.
-
-## Unity Explorer
-[Unity Explorer](https://github.com/sinai-dev/UnityExplorer) is a tool which adds an in-game UI that allows you to explore, debug, and modify the game while it's running. This tool can be highly useful to get to know the game's technical side better, and his hence strongly recommended.
-
-You will want to download the version compatible with the latest version of BepInEx (5).
-
-[![image](https://github.com/LethalCompany/LethalCompanyModdingWiki/assets/89798523/56027c1a-dfd8-4b99-8756-a496c7dd18ca)](https://github.com/sinai-dev/UnityExplorer/releases/latest/download/UnityExplorer.BepInEx5.Mono.zip)
-
 ## BepInEx
 To actually load mods into the game, we need a mod loader. This is where BepInEx comes in! **Be**pis **In**jector **Ex**tensible is a patcher/plug-in framework for Unity games. It'll handle everything related to getting the plugin to actually load into the game, so we can focus on creating the plugin without having to worry about anything else.
 
@@ -59,5 +42,22 @@ Once installation is complete, boot up the game once to have it generate some co
 Enabled = true
 ```
 
-## Additional optional tools
+## Decompiler (optional)
+A decompiler allows you to decompile an existing program. This is technical terminology that can roughly be translated to "it allows you to peek behind the curtain and see what the code of a program looks like". Why is this important, you may ask? Well, if we're going to mod a game, we first need to know *what* to mod. Do we want to reduce the price of items? We'll need to know in what part of the code items are displayed and sold to the player. Do we want to add a weather condition? We'll need to know in what parts of the code the game handles and spawns weather.
+
+We recommend one (or both) of two free options:
+- [dnSpy](https://github.com/dnSpy/dnSpy)
+- [ILSpy](https://github.com/icsharpcode/ILSpy)
+
+If you have access to a Jetbrains License, we recommend the following paid option:
+- [Rider](https://www.jetbrains.com/rider/) -- As mentioned previously, this IDE has a built-in decompiler. This can save you some time. Note that the above two tools can apparently be integrated into Visual Studio, though the author has no experience with this.
+
+## Unity Explorer (optional)
+[Unity Explorer](https://github.com/sinai-dev/UnityExplorer) is a tool which adds an in-game UI that allows you to explore, debug, and modify the game while it's running. This tool can be highly useful to get to know the game's technical side better, and his hence strongly recommended.
+
+You will want to download the version compatible with the latest version of BepInEx (5).
+
+[![image](https://github.com/LethalCompany/LethalCompanyModdingWiki/assets/89798523/56027c1a-dfd8-4b99-8756-a496c7dd18ca)](https://github.com/sinai-dev/UnityExplorer/releases/latest/download/UnityExplorer.BepInEx5.Mono.zip)
+
+## Additional optional tools (optional)
 There are a number of BepInEx plugins and tools that might be useful as you get more experienced with modding. The BepInEx devs have helpfully listed them [here](https://docs.bepinex.dev/articles/dev_guide/dev_tools.html).
