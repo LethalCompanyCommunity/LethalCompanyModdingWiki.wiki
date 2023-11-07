@@ -4,4 +4,4 @@ This wiki will serve as a guide to modding the game, and navigating several of t
 
 In short -- if you want to learn how to mod, this is the place you're looking for!
 
-To continue, use the sidebar to find topics to explore. If you're new to modding, we recommend starting at the [initial setup](https://github.com/LethalCompany/LethalCompanyModdingWiki/wiki/Initial-setup] and advancing one topic at a time.
+To continue, use the sidebar to find topics to explore. If you're new to modding, we recommend starting at the [initial setup](https://github.com/LethalCompany/LethalCompanyModdingWiki/wiki/Initial-setup) and advancing one topic at a time.
