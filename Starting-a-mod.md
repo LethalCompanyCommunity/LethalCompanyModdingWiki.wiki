@@ -14,9 +14,11 @@ dotnet new -i BepInEx.Templates --nuget-source https://nuget.bepinex.dev/v3/inde
 Next, you'll want to create a new project (sometimes called "solution", in CSharp). There are two main ways to do this.
 
 ### Using an IDE (more control)
+
 Depending on your IDE, this process will look slightly different. You'll want to give the solution the name of your soon-to-be mod. If given the option to use a template (you may want to google for *"how to use template in `insert your IDE name here, for example "Rider" or "Visual Studio"`"*), use the `BepInEx 5 Plugin Template`.
 
 ### Using the console (simpler)
+
 Alternatively, you can open a console and run the following command, assuming you've set up the templates using the command above. Replace `MyFirstPlugin` with your mod's name:
 
 ```cmd
@@ -34,3 +36,15 @@ Mods are developed for specific versions of Unity and .NET, which can be specifi
 Our [template project](https://github.com/LethalCompany/LethalCompanyModdingWiki/tree/main/LethalCompanyPluginTemplate) has an example `.csproj` file that is properly configured, which can be found [here](https://github.com/LethalCompany/LethalCompanyModdingWiki/blob/main/LethalCompanyPluginTemplate/LethalCompanyPluginTemplate.csproj). Please check and compare your local mod's file with this file, and make sure the following segment is the same (except for the `AssemblyName`, `Description`, and `Version`).
 
 ![image](https://github.com/LethalCompany/LethalCompanyModdingWiki/assets/89798523/e09a8ae7-3c13-42a0-88bb-cf017b59abbc)
+
+## "Building" your mod
+
+Your IDE is capable of turning your code into a file that can be run (in this case by BepInEx as a mod). This process is called "building" or "compiling". In this case, it will turn your code into a `.dll` file. This file *is* your mod.
+
+Depending on your IDE, the build button may be placed differently. For Rider, it is in the top right:
+
+![image](https://github.com/LethalCompany/LethalCompanyModdingWiki/assets/89798523/fe4bd6d2-8948-4045-a05c-b9703916feea)
+
+Once built, you should be able to find the `.dll` file in your project's folder, in the following subfolder path (once again replacing `MyFirstPlugin` with the name you gave your mod/project): `MyFirstPlugin/bin/Release/netstandard2.1/MyFirstPlugin.dll`
+
+Simply copy & paste this `.dll` file into the `BepInEx/plugins` folder, in your game directory, and it should run the mod. We recommend keeping the default `LogInfo` statement in your `Awake` method that comes with the template. If you have this statement, you should see it appear in the console that opens when you run the game (after installing BepInEx, and enabling the console as per the first wiki article).
