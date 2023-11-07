@@ -72,14 +72,14 @@ For additional reading, please see [GitHub's documentation](https://docs.github.
 
 In short, Git(Hub) allows you to do the following things without hassle:
 - Keep a *complete* history of your project
- - Allows you to revert to a previous version if you made a mistake
- - Allows you to retrieve your code if your hard drive fails, or you delete something by accident
- - Allows you to revisit previous updates and patch notes, adding implicit documentation to your project (when done right)
+  - Allows you to revert to a previous version if you made a mistake
+  - Allows you to retrieve your code if your hard drive fails, or you delete something by accident
+  - Allows you to revisit previous updates and patch notes, adding implicit documentation to your project (when done right)
 - Collaborate with others
- - Others can send *requests* to update files of your project
- - Others can download your code and learn from it
- - Others can continue updating your project, *long* after you've stopped caring about it
- - Others can help you fix a bug, and you can easily get that bug fixed version of your project
+  - Others can send *requests* to update files of your project
+  - Others can download your code and learn from it
+  - Others can continue updating your project, *long* after you've stopped caring about it
+  - Others can help you fix a bug, and you can easily get that bug fixed version of your project
 
 Without going into too much detail, there is a difference between "Git", and "GitHub". Git is a program that anyone can run. GitHub is a website that makes this program available to others through the cloud - allowing for collaborating, and remote backups. You *can* just use Git locally, but you'll lose a lot of the benefits. An alternative to GitHub is [GitLab](https://about.gitlab.com/).
 
