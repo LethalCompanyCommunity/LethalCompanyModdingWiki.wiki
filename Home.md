@@ -1,4 +1,4 @@
-### Welcome to the Lethal Company modding wiki!
+# Welcome to the Lethal Company modding wiki!
 
 This wiki will serve as a guide to modding the game, and navigating several of the facets of modding in general. It covers everything from [setting up your development environment](), to [publishing a mod](); and even covers some aspects often missed in modding guides such as the [usage of Git(Hub)]() and some basics on [open-source ethics]().
 
