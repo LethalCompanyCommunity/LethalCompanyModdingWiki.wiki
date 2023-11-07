@@ -57,6 +57,12 @@ You will very likely also need the `UnityEngine.dll`, since this is required to 
 
 The [template project](https://github.com/LethalCompany/LethalCompanyModdingWiki/tree/main/LethalCompanyPluginTemplate) has both of these set up, so you can copy that part of the `.csproj` file. You **will** need to edit the path to be correct, however.
 
-## Additional reading
+## Additional guides
 
 We highly recommend reading through the rest of the [official BepInEx guide](https://docs.bepinex.dev/articles/dev_guide/plugin_tutorial/2_plugin_start.html) for extra information.
+
+# Next steps
+
+We recommend reading through our very short guide on [open-source & ethics](https://github.com/LethalCompany/LethalCompanyModdingWiki/wiki/Open%E2%80%90source-&-ethics), to help foster a healthy modding community.
+
+Once you've finished a mod, you can [publish it](https://github.com/LethalCompany/LethalCompanyModdingWiki/wiki/Publishing-your-mod).
