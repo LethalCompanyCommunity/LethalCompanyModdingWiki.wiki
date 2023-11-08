@@ -17,6 +17,8 @@ Next, you'll want to create a new project (sometimes called "solution", in CShar
 
 Depending on your IDE, this process will look slightly different. You'll want to give the solution the name of your soon-to-be mod. If given the option to use a template (you may want to google for *"how to use template in `insert your IDE name here, for example "Rider" or "Visual Studio"`"*), use the `BepInEx 5 Plugin Template`.
 
+> Note for Rider users: You'll need to add the BepInEx NuGet source to your global source list. Do this by going to the NuGet tool tab, clicking on the `Sources`, and then clicking on the green "+" icon in the `Feeds` sub-tab. There, add a new entry named `BepInEx`, with as URL `https://nuget.bepinex.dev/v3/index.json`
+
 ### Using the console (simpler)
 
 Alternatively, you can open a console and run the following command, assuming you've set up the templates using the command above. Replace `MyFirstPlugin` with your mod's name:
@@ -31,7 +33,7 @@ We recommend creating a folder somewhere easily accessible that will store all o
 
 ## Making sure your mod is set up correctly
 
-Mods are developed for specific versions of Unity and .NET, which can be specified in a configuration file. This file is a `.csproj` file, and has as name the name of your mod (e.g. `MyFirstPlugin.csproj`). If you used the console command correctly, it should work out of the box. However, you'll want to double check this to prevent any easy-to-fix problems that can result from this.
+Mods are developed for specific versions of Unity and .NET, which can be specified in a configuration file. This file is a `.csproj` file, and has as name the name of your mod (e.g. `MyFirstPlugin.csproj`). If you used the console command correctly, it should work out of the box. However, you'll want to double check this to prevent any easy-to-fix problems that can result from not having it set up correctly. When using an IDE, the template might not use the correct version, so in this case you'll definitely have to check things.
 
 Our [template project](https://github.com/LethalCompany/LethalCompanyModdingWiki/tree/main/LethalCompanyPluginTemplate) has an example `.csproj` file that is properly configured, which can be found [here](https://github.com/LethalCompany/LethalCompanyModdingWiki/blob/main/LethalCompanyPluginTemplate/LethalCompanyPluginTemplate.csproj). Please check and compare your local mod's file with this file, and make sure the following segment is the same (except for the `AssemblyName`, `Description`, and `Version`).
 
@@ -45,7 +47,7 @@ Depending on your IDE, the build button may be placed differently. For Rider, it
 
 ![image](https://github.com/LethalCompany/LethalCompanyModdingWiki/assets/89798523/fe4bd6d2-8948-4045-a05c-b9703916feea)
 
-Once built, you should be able to find the `.dll` file in your project's folder, in the following subfolder path (once again replacing `MyFirstPlugin` with the name you gave your mod/project): `MyFirstPlugin/bin/Release/netstandard2.1/MyFirstPlugin.dll`
+Once built, you should be able to find the `.dll` file in your project's folder, in the following subfolder path (once again replacing `MyFirstPlugin` with the name you gave your mod/project): `MyFirstPlugin/bin/(Release or Debug)/netstandard2.1/MyFirstPlugin.dll`
 
 Simply copy & paste this `.dll` file into the `BepInEx/plugins` folder, in your game directory, and it should run the mod. We recommend keeping the default `LogInfo` statement in your `Awake` method that comes with the template. If you have this statement, you should see it appear in the console that opens when you run the game (after installing BepInEx, and enabling the console as per the first wiki article).
 
