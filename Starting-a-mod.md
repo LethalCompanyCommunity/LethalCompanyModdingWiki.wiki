@@ -59,6 +59,8 @@ You will very likely also need the `UnityEngine.dll`, since this is required to 
 
 The [template project](https://github.com/LethalCompany/LethalCompanyModdingWiki/tree/main/LethalCompanyPluginTemplate) has both of these set up, so you can copy that part of the `.csproj` file. You **will** need to edit the path to be correct, however.
 
+The assemblies can be found in the `Managed` folder, in the game's directory.
+
 ## Additional guides
 
 We highly recommend reading through the rest of the [official BepInEx guide](https://docs.bepinex.dev/articles/dev_guide/plugin_tutorial/2_plugin_start.html) for extra information.
