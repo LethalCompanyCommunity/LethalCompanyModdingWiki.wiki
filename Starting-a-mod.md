@@ -3,6 +3,10 @@
 
 This guide follows certain parts of the [official BepInEx guide](https://docs.bepinex.dev/articles/dev_guide/plugin_tutorial/2_plugin_start.html).
 
+## Using the template repository
+
+We have created a [template repository](https://github.com/LethalCompany/LethalCompanyTemplate) on GitHub. If you're remotely familiar with GitHub, or willing to [learn](https://github.com/LethalCompany/LethalCompanyModdingWiki/wiki/Initial-setup#creating-a-github-account), this might serve as a quick start. It does come with some minor drawbacks such as it using "LethalCompanyTemplate" as project name in a number of files, but you can edit this. It should build out-of-the-box with no edits required; though you may need to add BepInEx as a NuGet source (see
+
 ## Creating your project
 
 First things first, you'll need to create your project. If you've not done so already, we recommend running the following command in a console to add some BepInEx templates for new projects:
@@ -17,8 +21,6 @@ Next, you'll want to create a new project (sometimes called "solution", in CShar
 
 Depending on your IDE, this process will look slightly different. You'll want to give the solution the name of your soon-to-be mod. If given the option to use a template (you may want to google for *"how to use template in `insert your IDE name here, for example "Rider" or "Visual Studio"`"*), use the `BepInEx 5 Plugin Template`.
 
-> Note for Rider users: You'll need to add the BepInEx NuGet source to your global source list. Do this by going to the NuGet tool tab, clicking on the `Sources`, and then clicking on the green "+" icon in the `Feeds` sub-tab. There, add a new entry named `BepInEx`, with as URL `https://nuget.bepinex.dev/v3/index.json`
-
 ### Using the console (simpler)
 
 Alternatively, you can open a console and run the following command, assuming you've set up the templates using the command above. Replace `MyFirstPlugin` with your mod's name:
@@ -30,6 +32,20 @@ dotnet new bepinex5plugin -n MyFirstPlugin -T "netstandard2.1" -U "2022.3.9"
 ## Organising your modding projects
 
 We recommend creating a folder somewhere easily accessible that will store all of your future modding projects. Something like "LethalCompanyMods". Move the newly created folder for your mod into this folder, to keep things well-organised.
+
+## Adding NuGet source
+
+BepInEx uses a separate NuGet source. You'll need to add the BepInEx NuGet source to your global source list.
+
+The BepInEx NuGet source has the following configuration:
+```
+name: BepInEx
+url: https://nuget.bepinex.dev/v3/index.json
+```
+
+For Rider, you can do this by going to the NuGet tool tab, clicking on the `Sources`, and then clicking on the green "+" icon in the `Feeds` sub-tab. There, add a new entry using the above configuration. See [Rider's docs](https://www.jetbrains.com/help/rider/Using_NuGet.html#sources) for more info.
+
+For Visual Studio, please follow [this documentation](https://learn.microsoft.com/en-us/nuget/consume-packages/install-use-packages-visual-studio#package-sources).
 
 ## Making sure your mod is set up correctly
 
