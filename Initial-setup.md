@@ -20,7 +20,7 @@ By far the most important tool in a programmer's toolbox is an IDE (=integrated 
 You might wonder why some of these are important, and that falls outside of the scope of this wiki, but rest assured they're essential and will save you a lot of headaches. Do *not* try and create mods in a simple text editor such as notepad. Technically, you can do this, but there's no reason for it beyond masochism.
 
 For IDE's, we recommend one of the following free options:
-- [Visual Studio](https://visualstudio.microsoft.com/) -- **Recommended** -- An all-in-one package. Slightly more complicated, but comes with more features.
+- [Visual Studio](https://visualstudio.microsoft.com/) -- **Recommended** -- An all-in-one package. Slightly more complicated, but comes with more features. Has a built-in decompiler, which can save some time.
 - [Visual Studio Code](https://code.visualstudio.com/) -- A more lightweight package.
 
 If you have access to a Jetbrains License, we recommend the following paid option:
@@ -48,9 +48,9 @@ A decompiler allows you to decompile an existing program. This is technical term
 We recommend one (or both) of two free options:
 - [dnSpy](https://github.com/dnSpy/dnSpy)
 - [ILSpy](https://github.com/icsharpcode/ILSpy)
+- [dotPeek](https://www.jetbrains.com/decompiler/)
 
-If you have access to a Jetbrains License, we recommend the following paid option:
-- [Rider](https://www.jetbrains.com/rider/) -- As mentioned previously, this IDE has a built-in decompiler. This can save you some time. Note that the above two tools can apparently be integrated into Visual Studio, though the author has no experience with this.
+Note you do not necessarily need this if you have Rider or Visual Studio, since they come with built-in decompilers. Note that different decompilers offer slightly different results, and have different interfaces. This largely comes down to preference.
 
 ## Unity Explorer (optional)
 [Unity Explorer](https://github.com/sinai-dev/UnityExplorer) is a tool which adds an in-game UI that allows you to explore, debug, and modify the game while it's running. This tool can be highly useful to get to know the game's technical side better, and his hence strongly recommended.
