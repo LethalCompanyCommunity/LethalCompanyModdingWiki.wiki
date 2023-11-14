@@ -1,7 +1,3 @@
-> This page is a work-in-progress
->
-> There are more options available, we just listed a small number of them
-
 There are a number of options for releasing your mods:
 
 # Mod websites
