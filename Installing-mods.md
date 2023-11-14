@@ -2,6 +2,8 @@
 
 First, you'll need to install BepInEx. Luckily, they have a great [guide](https://docs.bepinex.dev/articles/user_guide/installation/index.html) you can follow for this step!
 
+The version of BepInEx you want to install is the x64 version. A direct link is [here](https://github.com/BepInEx/BepInEx/releases/download/v5.4.22/BepInEx_x64_5.4.22.0.zip).
+
 Once BepInEx is installed, your Lethal Company folder should look something like this:
 ![image](https://github.com/LethalCompany/LethalCompanyModdingWiki/assets/89798523/4fe98054-a7b4-437d-a6d9-d59b45badadd)
 
