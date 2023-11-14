@@ -4,6 +4,10 @@ First, you'll need to install BepInEx. Luckily, they have a great [guide](https:
 
 The version of BepInEx you want to install is the x64 version. A direct link is [here](https://github.com/BepInEx/BepInEx/releases/download/v5.4.22/BepInEx_x64_5.4.22.0.zip).
 
+You'll need to extract this zip file in the game's installation location. You can easily find this by going to steam, right clicking on the game, and pressing the following:
+
+![image](https://github.com/LethalCompany/LethalCompanyModdingWiki/assets/89798523/73a974a5-e5f8-4457-a79b-2404a9fec42a)
+
 Once BepInEx is installed, your Lethal Company folder should look something like this:
 ![image](https://github.com/LethalCompany/LethalCompanyModdingWiki/assets/89798523/4fe98054-a7b4-437d-a6d9-d59b45badadd)
 
