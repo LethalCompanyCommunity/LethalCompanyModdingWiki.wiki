@@ -1,4 +1,5 @@
 # Install BepInEx
+> Note that this portion of the wiki only applies to manual installation. If you use [Thunderstore](https://thunderstore.io/), this isn't necessary.
 
 First, you'll need to install BepInEx. Luckily, they have a great [guide](https://docs.bepinex.dev/articles/user_guide/installation/index.html) you can follow for this step!
 
